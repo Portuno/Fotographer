@@ -1,6 +1,7 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { Analytics } from '@vercel/analytics/react';
 import { PushPin, Polaroid, TypedNote, ScotchTape } from './components/VisualElements';
+import FilmDossier from './components/FilmDossier';
 import { CAST_DATA, EVIDENCE_GALLERY, INTRO_VIDEO, MAIN_PHOTO } from './constants';
 import { CastMember, EvidenceItem } from './types';
 import { supabase, uploadFileToSupabase, getClientInfo, AnonymousTip, RecruitmentSubmission, ConfidentialContact } from './lib/supabase';
@@ -317,7 +318,7 @@ const App: React.FC = () => {
                </div>
                <PushPin color="silver" className="top-2 left-1/2" />
                <h1 className="text-4xl md:text-6xl font-elite text-black mb-2 tracking-tighter uppercase border-b-2 border-black pb-2">
-                 El Fotógrafo
+                 El Fotógrapher
                </h1>
                <div className="flex justify-between text-xs md:text-sm text-gray-700 font-bold uppercase mt-2">
                   <span>Caso #: 8920-X</span>
@@ -341,7 +342,10 @@ const App: React.FC = () => {
                <TypedNote rotation={-2} className="w-full md:w-5/6 mx-auto">
                  <h2 className="font-bold text-lg mb-2 underline decoration-red-500 decoration-wavy">SINOPSIS</h2>
                  <p>
-                   Tras tres años desde su desaparición, vuelve a aparecer El <em>Fotógrapher</em>, un artista urbano furtivo de la ciudad de Valencia. Una periodista obsesiva y un psicólogo paranoico se deciden a investigarlo, evitando caer en la locura.
+                   Una periodista obsesiva y un psicólogo paranoico intentan atrapar a un artista urbano que los acecha.
+                 </p>
+                 <p className="mt-3">
+                   Tras tres años desde su desaparición, vuelve a aparecer El <em>Fotógrapher</em>, un artista urbano furtivo de la ciudad de Valencia.
                  </p>
                  <br/>
                  <p className="font-marker text-red-700 text-xl text-right transform -rotate-2">¿Quién vigila?</p>
@@ -633,6 +637,8 @@ const App: React.FC = () => {
 
         </section>
 
+        <FilmDossier />
+
         {/* Footer / Contact */}
         <footer className="relative mt-20 text-center pb-20">
            <div className="inline-block relative">
@@ -708,7 +714,7 @@ const App: React.FC = () => {
               
               <div className="text-xs md:text-sm font-mono text-gray-500 mt-4 space-y-1">
                  <p>
-                   DIRECCIÓN: <span className="text-gray-300">CAMILA VERDUN LOMBA</span>
+                   DIRECCIÓN: <span className="text-gray-300">CAMILA VERDÚN LOMBA</span>
                  </p>
                  <p>
                    PRODUCCIÓN: <span className="text-gray-300">LAUTARO J. SARNI</span>

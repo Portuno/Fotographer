@@ -15,9 +15,11 @@ if (!supabaseUrl || !supabaseAnonKey) {
   console.error('VITE_SUPABASE_ANON_KEY=tu_key');
 }
 
+// createClient lanza si la URL está vacía; un placeholder permite montar la SPA
+// (y conservar el HTML semántico) aunque falten las variables de entorno.
 export const supabase = createClient(
-  supabaseUrl || '',
-  supabaseAnonKey || ''
+  supabaseUrl || 'https://placeholder.supabase.co',
+  supabaseAnonKey || 'public-anon-placeholder'
 );
 
 // Tipos para las tablas

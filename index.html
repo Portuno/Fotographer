@@ -3,7 +3,108 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>El Fotógrafo - Caso Abierto</title>
+    <title>El Fotógrapher (2026) — Película de cine negro valenciano | Versa Producciones</title>
+    <meta name="description" content="El Fotógrapher (El Fotographer, 2026) es un largometraje independiente de cine negro valenciano de Versa Producciones. Una periodista obsesiva y un psicólogo paranoico intentan atrapar a un artista urbano que los acecha." />
+    <meta name="author" content="Camila Verdún Lomba, Lautaro J. Sarni" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.elfotographer.com/" />
+
+    <meta property="og:type" content="video.movie" />
+    <meta property="og:site_name" content="El Fotógrapher" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:url" content="https://www.elfotographer.com/" />
+    <meta property="og:title" content="El Fotógrapher (2026) — Película de cine negro valenciano | Versa Producciones" />
+    <meta property="og:description" content="Una periodista obsesiva y un psicólogo paranoico intentan atrapar a un artista urbano que los acecha. Largometraje independiente de cine negro valenciano dirigido por Camila Verdún Lomba." />
+    <meta property="og:image" content="https://www.elfotographer.com/images/og-el-fotographer.png" />
+    <meta property="og:image:alt" content="Fotograma de El Fotógrapher: la periodista y el psicólogo en una calle nocturna de Valencia" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://www.elfotographer.com/" />
+    <meta name="twitter:title" content="El Fotógrapher (2026) — Película de cine negro valenciano | Versa Producciones" />
+    <meta name="twitter:description" content="Una periodista obsesiva y un psicólogo paranoico intentan atrapar a un artista urbano que los acecha." />
+    <meta name="twitter:image" content="https://www.elfotographer.com/images/og-el-fotographer.png" />
+    <meta name="twitter:image:alt" content="Fotograma de El Fotógrapher, cine negro valenciano" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Movie",
+            "@id": "https://www.elfotographer.com/#movie",
+            "name": "El Fotógrapher",
+            "alternateName": ["El Fotographer", "El Fotógrapher (2026)"],
+            "description": "Una periodista obsesiva y un psicólogo paranoico intentan atrapar a un artista urbano que los acecha.",
+            "genre": ["Cine negro valenciano", "Suspense", "Arte urbano", "Comedia dramática"],
+            "inLanguage": ["es", "ca-valencia"],
+            "countryOfOrigin": {
+              "@type": "Country",
+              "name": "ES"
+            },
+            "dateCreated": "2026",
+            "duration": "PT60M",
+            "director": {
+              "@type": "Person",
+              "name": "Camila Verdún Lomba",
+              "url": "https://camilaverdun.com/"
+            },
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Camila Verdún Lomba",
+                "url": "https://camilaverdun.com/"
+              },
+              {
+                "@type": "Person",
+                "name": "Lautaro J. Sarni"
+              }
+            ],
+            "producer": [
+              {
+                "@type": "Person",
+                "name": "Camila Verdún Lomba",
+                "url": "https://camilaverdun.com/"
+              },
+              {
+                "@type": "Person",
+                "name": "Lautaro J. Sarni"
+              }
+            ],
+            "productionCompany": {
+              "@id": "https://www.versaproducciones.com/#organization"
+            },
+            "url": "https://www.elfotographer.com/",
+            "image": "https://www.elfotographer.com/images/og-el-fotographer.png",
+            "sameAs": [
+              "https://www.instagram.com/el_fotographer/",
+              "https://www.versaproducciones.com/"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.elfotographer.com/#website",
+            "name": "El Fotógrapher",
+            "alternateName": ["El Fotographer"],
+            "url": "https://www.elfotographer.com/",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://www.versaproducciones.com/#organization"
+            },
+            "about": {
+              "@id": "https://www.elfotographer.com/#movie"
+            }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.versaproducciones.com/#organization",
+            "name": "Versa Producciones",
+            "url": "https://www.versaproducciones.com/",
+            "sameAs": ["https://www.versaproducciones.com/"]
+          }
+        ]
+      }
+    </script>
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,13 +117,13 @@
       .font-typewriter { font-family: 'Courier Prime', monospace; }
       .font-marker { font-family: 'Permanent Marker', cursive; }
       .font-elite { font-family: 'Special Elite', cursive; }
-      
+
       /* Corkboard Texture */
       .bg-cork {
         background-color: #3f2e21;
         background-image: url("https://www.transparenttextures.com/patterns/cork-board.png");
       }
-      
+
       /* Noise Overlay */
       .noise-overlay {
         position: fixed;
@@ -35,7 +136,7 @@
         opacity: 0.05;
         z-index: 50;
       }
-      
+
       /* Custom Scrollbar */
       ::-webkit-scrollbar {
         width: 10px;
@@ -47,7 +148,7 @@
         background: #4a4a4a;
         border: 1px solid #000;
       }
-      
+
       /* Hide scrollbar for evidence carousel */
       .evidence-carousel {
         -ms-overflow-style: none;
@@ -56,10 +157,70 @@
       .evidence-carousel::-webkit-scrollbar {
         display: none;
       }
+
+      .seo-fallback {
+        max-width: 48rem;
+        margin: 0 auto;
+        padding: 2.5rem 1.25rem 4rem;
+        color: #f5f5f4;
+        font-family: 'Courier Prime', monospace;
+        line-height: 1.6;
+      }
+      .seo-fallback h1,
+      .seo-fallback h2 {
+        font-family: 'Special Elite', cursive;
+        letter-spacing: 0.02em;
+      }
+      .seo-fallback a { color: #fca5a5; }
     </style>
 </head>
   <body class="bg-stone-900 text-stone-100 overflow-x-hidden">
-    <div id="root"></div>
+    <div id="root">
+      <main class="seo-fallback">
+        <p>Versa Producciones presenta</p>
+        <h1>El Fotógrapher</h1>
+        <p>El Fotographer · Película de ficción · Largometraje independiente · Cine negro valenciano · 2026</p>
+        <p>Una periodista obsesiva y un psicólogo paranoico intentan atrapar a un artista urbano que los acecha.</p>
+        <p>An obsessive journalist and a paranoid psychologist try to catch the street artist who is stalking them.</p>
+
+        <h2>Sinopsis</h2>
+        <p>Tras años de silencio, la figura de un artista urbano furtivo vuelve a aparecer en las calles de Valencia. Una periodista obsesiva y un psicólogo paranoico intentan atrapar a ese artista, que los acecha.</p>
+
+        <h2>Ficha técnica</h2>
+        <dl>
+          <dt>Título oficial</dt>
+          <dd>El Fotógrapher (El Fotographer)</dd>
+          <dt>Año</dt>
+          <dd>2026</dd>
+          <dt>Duración</dt>
+          <dd>Aprox. 60 min</dd>
+          <dt>Género</dt>
+          <dd>Cine negro valenciano, suspense, arte urbano, comedia dramática</dd>
+          <dt>Formato</dt>
+          <dd>Película de ficción / largometraje independiente</dd>
+          <dt>Rodaje</dt>
+          <dd>Valencia, España</dd>
+          <dt>Idioma</dt>
+          <dd>Español, con valenciano</dd>
+          <dt>Dirección</dt>
+          <dd>Camila Verdún Lomba</dd>
+          <dt>Guion y producción</dt>
+          <dd>Camila Verdún Lomba y Lautaro J. Sarni</dd>
+          <dt>Productora</dt>
+          <dd>Versa Producciones</dd>
+        </dl>
+
+        <h2>Sobre la película</h2>
+        <p>El Fotógrapher es una película de ficción de cine negro valenciano producida por Versa Producciones. El sitio oficial es https://www.elfotographer.com/. Esta obra no es un perfil de artista urbano ni otra película con un título parecido: es el largometraje independiente de 2026 dirigido por Camila Verdún Lomba.</p>
+        <p>
+          <a href="https://www.versaproducciones.com/">Versa Producciones</a>
+          ·
+          <a href="https://www.instagram.com/el_fotographer/">Instagram @el_fotographer</a>
+          ·
+          <a href="https://camilaverdun.com/">Camila Verdún Lomba</a>
+        </p>
+      </main>
+    </div>
     <script type="module" src="/index.tsx"></script>
   </body>
 </html>
