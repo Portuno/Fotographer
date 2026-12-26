@@ -1,13 +1,13 @@
-# El Fotógrafo - Investigation Board
+# El Fotógrapher - Investigation Board
 
-Una experiencia web inmersiva para la película "El Fotógrafo", diseñada como una pizarra de investigación policial.
+Una experiencia web inmersiva para la película "El Fotógrapher" (también escrita El Fotographer), diseñada como una pizarra de investigación policial. Sitio oficial: https://www.elfotographer.com/
 
 ## Sinopsis
 Tras años de silencio, la figura mítica de un artista urbano furtivo vuelve a aparecer en las calles de Valencia. Una periodista y un psicólogo investigan si se trata de su retorno o de un imitador que conoce demasiado bien su obra.
 
 ## Créditos
 
-*   **Dirección:** Camila Verdun Lomba
+*   **Dirección:** Camila Verdún Lomba
 *   **Producción:** Lautaro J. Sarni
 *   **Productora:** [Versa Producciones](https://www.versaproducciones.com)
 

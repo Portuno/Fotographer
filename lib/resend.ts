@@ -124,7 +124,7 @@ export const emailTemplates = {
           <p><strong>URL:</strong> <a href="${fileUrl}" style="color: #b91c1c;">Ver archivo</a></p>
           <p><strong>Fecha:</strong> ${new Date().toLocaleString('es-ES')}</p>
           <p style="margin-top: 20px; font-size: 12px; color: #888;">
-            Caso #8920-X - El Fotógrafo
+            Caso #8920-X - El Fotógrapher
           </p>
         </div>
       </div>
@@ -132,7 +132,7 @@ export const emailTemplates = {
   }),
 
   newRecruitment: (codeName: string, email: string) => ({
-    subject: '🔴 Nuevo Reclutamiento - El Fotógrafo',
+    subject: '🔴 Nuevo Reclutamiento - El Fotógrapher',
     html: `
       <div style="font-family: 'Courier New', monospace; background-color: #1a1a1a; color: #fff; padding: 20px;">
         <div style="background-color: #3f2e21; padding: 20px; border: 2px solid #7f1d1d;">
@@ -143,7 +143,7 @@ export const emailTemplates = {
           <p><strong>Email:</strong> ${email}</p>
           <p><strong>Fecha:</strong> ${new Date().toLocaleString('es-ES')}</p>
           <p style="margin-top: 20px; font-size: 12px; color: #888;">
-            Caso #8920-X - El Fotógrafo
+            Caso #8920-X - El Fotógrapher
           </p>
         </div>
       </div>
@@ -151,7 +151,7 @@ export const emailTemplates = {
   }),
 
   newContact: (name: string, email: string, message: string, subject?: string) => ({
-    subject: subject || '🔴 Nuevo Contacto Confidencial - El Fotógrafo',
+    subject: subject || '🔴 Nuevo Contacto Confidencial - El Fotógrapher',
     html: `
       <div style="font-family: 'Courier New', monospace; background-color: #1a1a1a; color: #fff; padding: 20px;">
         <div style="background-color: #3f2e21; padding: 20px; border: 2px solid #7f1d1d;">
@@ -166,7 +166,7 @@ export const emailTemplates = {
             <p style="white-space: pre-wrap;">${message || 'Sin mensaje'}</p>
           </div>
           <p style="margin-top: 20px; font-size: 12px; color: #888;">
-            Caso #8920-X - El Fotógrafo
+            Caso #8920-X - El Fotógrapher
           </p>
         </div>
       </div>
